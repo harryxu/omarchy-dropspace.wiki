@@ -1,4 +1,4 @@
 Screen cast demo.
 
-https://github.com/user-attachments/assets/3bb135a1-b160-4a84-9165-009ff2de7ee5
+https://github.com/user-attachments/assets/8f11551c-c3ed-413b-a9ed-dd6e6c67c1cd
 
